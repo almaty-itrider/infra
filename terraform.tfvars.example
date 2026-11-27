@@ -1,0 +1,13 @@
+domain      = "4etam.com"
+zone_id     = "TODO"
+account_id  = "TODO"
+github_user = "almaty-itrider"
+
+# Fill in after GitHub profile Settings -> Pages -> Add a domain shows it.
+github_pages_challenge = ""
+
+# Add "docs" once a repo is configured with docs.4etam.com as its custom domain.
+pages_subdomains = ["www"]
+
+forward_to    = "TODO@gmail.com"
+email_aliases = ["me"]
